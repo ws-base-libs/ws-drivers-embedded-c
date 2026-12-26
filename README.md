@@ -37,3 +37,7 @@ Only reusable parts belong here. Pin maps, product rules and safety limits stay 
 cmake -S . -B build -G Ninja -DWS_ERROR_DIR=<ws-error-embedded-c> -DWS_IO_DIR=<ws-io-embedded-c>
 cmake --build build && ctest --test-dir build --output-on-failure
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
