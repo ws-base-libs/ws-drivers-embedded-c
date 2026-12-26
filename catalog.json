@@ -8,8 +8,10 @@
         "MAX31855K"
       ],
       "bus": "SPI",
-      "status": "host-tested",
-      "verified_on": [],
+      "status": "bench-verified",
+      "verified_on": [
+        "NUCLEO-F767ZI"
+      ],
       "since": "0.1.0",
       "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/max31855.pdf"
     }

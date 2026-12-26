@@ -5,7 +5,7 @@ Look here before writing a driver. If the part is missing, add it here instead o
 
 | Driver | Parts | What it is | Bus | Status | Since | CMake target |
 |---|---|---|---|---|---|---|
-| [max31855](drivers/temperature/max31855/README.md) | MAX31855K | K-type thermocouple converter with cold-junction compensation ([datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max31855.pdf)) | SPI | host-tested | 0.1.0 | `ws-driver-max31855` |
+| [max31855](drivers/temperature/max31855/README.md) | MAX31855K | K-type thermocouple converter with cold-junction compensation ([datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max31855.pdf)) | SPI | bench-verified: NUCLEO-F767ZI | 0.1.0 | `ws-driver-max31855` |
 
 **Include:** `<ws/drivers/<name>/<name>.h>`
 
