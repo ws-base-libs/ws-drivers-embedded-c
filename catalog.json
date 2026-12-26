@@ -1,0 +1,17 @@
+{
+  "drivers": [
+    {
+      "name": "max31855",
+      "category": "temperature",
+      "summary": "K-type thermocouple converter with cold-junction compensation",
+      "parts": [
+        "MAX31855K"
+      ],
+      "bus": "SPI",
+      "status": "host-tested",
+      "verified_on": [],
+      "since": "0.1.0",
+      "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/max31855.pdf"
+    }
+  ]
+}
